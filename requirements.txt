@@ -1,0 +1,15 @@
+﻿beautifulsoup4==4.14.2
+certifi==2025.11.12
+charset-normalizer==3.4.4
+idna==3.11
+lxml==6.0.2
+mkl-service==2.5.2
+mkl_fft @ file:///C:/b/abs_64riv3lfyn/croot/mkl_fft_1751310924052/work
+mkl_random @ file:///C:/b/abs_47jvsmau4j/croot/mkl_random_1751310922820/work
+numpy @ file:///C:/miniconda3/conda-bld/numpy_and_numpy_base_1760547750618/work/dist/numpy-2.3.3-cp313-cp313-win_amd64.whl#sha256=2ce6753b643572567dbca1781ab9bd4fc2ff03e38a66658e41dfb1b198a26cba
+requests==2.32.5
+setuptools==80.9.0
+soupsieve==2.8
+typing_extensions==4.15.0
+urllib3==2.5.0
+wheel==0.45.1
